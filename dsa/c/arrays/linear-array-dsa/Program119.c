@@ -1,0 +1,19 @@
+#include<stdio.h>
+//error
+int main(){
+  int *Brr = NULL;
+  int iLenfth =0;
+   printf("Enter number of elenments\n");
+   scanf("%d",&iLenfth);
+   //step2 :allocate the memory
+   Brr = (int * )malloc (iLenfth*sizeof(int));
+   //step 3 : accept the value from users
+   for(int i = 0;i<iLenfth;i++){
+    scanf("elements of arr :\n",&Brr[i]);
+   }
+   //step4 : use the memory(logic)
+   //step5 : deallocate the memory
+   free(Brr);
+
+    return 0;
+}
