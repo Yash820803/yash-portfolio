@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="10dp"
+    android:orientation="vertical"
+    android:background="@color/black"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Yash is Software Engineer" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_gravity="center_horizontal"
+        app:srcCompat="@drawable/img" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="150dp">
+       <TextView
+           android:id="@+id/textView3"
+           android:layout_width="match_parent"
+           android:layout_height="150dp"
+           android:text="A software engineer is a professional who designs, develops, tests, and maintains software systems by applying engineering principles to programming. They work with programming languages, data structures, algorithms, operating systems, and computer networks to build reliable, efficient, and scalable applications. Software engineers analyze problems, design solutions, write clean and maintainable code, debug and optimize performance, and collaborate with teams using tools like version control and testing frameworks. Their role can span areas such as application development, system software, web services, cybersecurity, and embedded systems, with a strong focus on problem-solving, logic, and continuous learning."/>
+
+
+
+    </ScrollView>
+
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        app:srcCompat="@drawable/img" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:text="THANK YOU" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:outlineAmbientShadowColor="@color/black"
+        app:srcCompat="@drawable/ic_launcher_foreground" />
+
+
+</LinearLayout>

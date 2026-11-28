@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DataBase</string>
+    <string name="enter_your_name">ENTER YOUR NAME</string>
+    <string name="enter_your_email_add">ENTER YOUR EMAIL ADD</string>
+    <string name="enter_your_passward">ENTER YOUR PASSWARD</string>
+    <string name="signup">SIGNUP</string>
+    <string name="enter_unique_id">ENTER UNIQUE ID</string>
+</resources>
