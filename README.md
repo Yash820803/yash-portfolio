@@ -89,4 +89,4 @@ python train.py
 
 ## 📄 Resume
 
-[Download Resume (PDF)](docs/resume/Yash_Bhondave_Resume.pdf)
+[Download Resume (PDF)](docs/resume/Yash_Bhondave_Resume.pdf) | [Download DL Resume (PDF)](docs/resume/Yash_Bhondave_DL_Resume.pdf)
