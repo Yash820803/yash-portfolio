@@ -86,3 +86,7 @@ python train.py
 ---
 
 *This monorepo replaces 63 individual repositories for better organization and showcase.*
+
+## 📄 Resume
+
+[Download Resume (PDF)](docs/resume/Yash_Bhondave_Resume.pdf)
