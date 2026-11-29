@@ -1,7 +1,5 @@
 # Git History Migration Report
 
-# Generated after local migration verification
-
 Total original repositories: 63
 Non-empty repositories migrated: 16
 Empty repositories: 1 (splashscreen)
