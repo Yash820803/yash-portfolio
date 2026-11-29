@@ -1,0 +1,49 @@
+# Java
+*.class
+target/
+build/
+out/
+*.jar
+*.war
+*.ear
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# C/C++
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Android
+.gradle/
+local.properties
+build/
+captures/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temp / logs
+*.tmp
+*.log
