@@ -2,7 +2,7 @@
 using namespace std;
 template<class X> //templete header
 X Addition(X A ,X B){
-    x Ans;
+    X Ans;
     Ans = A +  B;
     return Ans;
 }

@@ -10,8 +10,8 @@ public:
    this->No2=B;
    }
    T Addition(){
-    int Ans;
-    T = No1 + No2;
+    T Ans;
+    Ans = No1 + No2;
     return Ans;
    }
     T Substraction(){
@@ -26,7 +26,7 @@ int main(){
    cout<<Aobj1.Substraction()<<"\n";
 
      Arithematic <double>Aobj2(11.1234,10.4567); 
-   cout<<Aobj1.Addition()<<"\n";
-   cout<<Aobj1.Substraction()<<"\n";
+   cout<<Aobj2.Addition()<<"\n";
+   cout<<Aobj2.Substraction()<<"\n";
     return 0;
 }

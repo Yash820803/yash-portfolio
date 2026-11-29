@@ -10,8 +10,8 @@ public:
    this->No2=B;
    }
    T Addition(){
-    int Ans;
-    T = No1 + No2;
+    T Ans;
+    Ans = No1 + No2;
     return Ans;
    }
     T Substraction(){
@@ -21,7 +21,7 @@ public:
    }
 };
 int main(){
-   Arithematic Aobj(11,10); //templet error
+   Arithematic <int>Aobj(11,10);
    cout<<Aobj.Addition()<<"\n";
    cout<<Aobj.Substraction()<<"\n";
     return 0;
