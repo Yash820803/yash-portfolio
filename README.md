@@ -120,4 +120,4 @@ Each repository contains the exact working code, a `README.md`, `requirements.tx
 
 ## 📄 Resume
 
-[Download Resume (PDF)](docs/resume/Yash_Bhondave_Resume.pdf) | [Download DL Resume (PDF)](docs/resume/Yash_Bhondave_DL_Resume.pdf)
+[Download Resume (PDF)](docs/resume/Yash_Bhondave_Resume.pdf) | [Download DL Resume (PDF)](docs/resume/Yash_Bhondave_DL_Resume.pdf) | **[Download DL Resume with clickable project links ⭐](docs/resume/Yash_Bhondave_DL_Resume_linked.pdf)**
